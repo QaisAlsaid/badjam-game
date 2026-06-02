@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/qais/dev/badjam_game/build/cmake_install.cmake",
+		"/home/qais/dev/badjam_game/build/vendor/raylib/cmake_install.cmake",
+		"/home/qais/dev/badjam_game/build/vendor/raylib/raylib/cmake_install.cmake",
+		"/home/qais/dev/badjam_game/build/vendor/raylib/raylib/external/glfw/cmake_install.cmake",
+		"/home/qais/dev/badjam_game/build/vendor/raylib/raylib/external/glfw/src/cmake_install.cmake",
+		"/home/qais/dev/badjam_game/build/vendor/entt/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

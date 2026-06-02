@@ -1,0 +1,88 @@
+{
+	"abstract" : true,
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"find_package",
+			"include",
+			"set_target_properties"
+		],
+		"files" : 
+		[
+			"/usr/share/cmake/Modules/FindOpenGL.cmake",
+			"vendor/raylib/cmake/LibraryConfigurations.cmake",
+			"vendor/raylib/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 49,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 38,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 849,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 857,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "OpenGL::EGL::@83a3c8edfb4834ace9c0",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "OpenGL::OpenGL::@83a3c8edfb4834ace9c0"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "OpenGL::OpenGL::@83a3c8edfb4834ace9c0"
+		}
+	],
+	"local" : true,
+	"name" : "OpenGL::EGL",
+	"paths" : 
+	{
+		"build" : "vendor/raylib/raylib",
+		"source" : "vendor/raylib/src"
+	},
+	"sources" : [],
+	"type" : "UNKNOWN_LIBRARY"
+}

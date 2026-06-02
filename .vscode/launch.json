@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Game",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/game",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "stopOnEntry": false,
+      "preLaunchTask": "CMake: build"
+    }
+  ]
+}
